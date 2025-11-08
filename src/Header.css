@@ -1,0 +1,123 @@
+.header {
+    background-color: #222;
+    color: #fff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+  }
+  
+  .logo h1 {
+    margin: 0;
+    font-size: 24px;
+  }
+  
+  .nav-menu ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+  }
+  
+  .nav-menu li {
+    margin: 0 15px;
+  }
+  
+  .nav-menu a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+  }
+  
+  .nav-menu a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Style du conteneur du panier */
+  .cart-container {
+    position: relative;
+  }
+  
+  .cart-link {
+    display: flex;
+    align-items: center;
+    position: relative;
+  }
+  
+  /* Badge du panier */
+  .cart-badge {
+    background-color: red;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: -5px;
+    right: -10px;
+  }
+  
+  .nav-menu {
+    display: flex;
+    justify-content: center;  /* Centrer le menu */
+    align-items: center;       /* Aligner verticalement */
+    width: 100%;
+  }
+  
+  .nav-menu ul {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .nav-menu li {
+    margin: 0 15px;
+    display: flex;
+    align-items: center;  /* Aligner verticalement */
+  }
+  
+  /* Correction pour aligner "Mon Panier" */
+  .cart-container {
+    display: flex;
+    align-items: center;
+    position: relative;
+  }
+  
+  /* Ajuster l'icône pour bien l'aligner avec le texte */
+  .cart-link {
+    display: flex;
+    align-items: center;
+    font-size: 16px;
+    color: white;
+    text-decoration: none;
+  }
+  
+  .cart-link svg {
+    margin-right: 5px; /* Espacement entre l'icône et le texte */
+    font-size: 18px;
+  }
+  
+  /* Ajustement du badge (s'il y en a un) */
+  .cart-badge {
+    position: absolute;
+    top: -5px;
+    right: -10px;
+    background-color: red;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
